@@ -1,5 +1,5 @@
 var cacheNamePre = 'calendar-';
-var cacheName = cacheNamePre + 'v0.1.032';
+var cacheName = cacheNamePre + 'v0.1.033';
 
 var filesToCache = [
   './',
